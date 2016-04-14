@@ -1,5 +1,6 @@
 ## AJAX
 
+**Objective** Sending data via ajax to action in Yii controller/action, returned data is used to replace the whole form. Contains the syntax for more than 1D array
 	$("#create_dispatch").click(function(e){
 		var finals = {};
 		//usually for dynamically created items (though in this case is more like already generated and just hiding it)
