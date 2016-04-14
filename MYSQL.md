@@ -1,6 +1,6 @@
-## Multiquery ##
+## Multiquery 
 
-### Joining 3 tables ###
+### Joining 3 tables 
 postal - entries created by person (contains information on who created, details of postal etc) 
 person_information - to get person's information (birthday, mobile, email, etc) 
 file_company - person's company (a person can have more than 1 company) 
