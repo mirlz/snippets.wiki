@@ -1,9 +1,3 @@
-# 1. Javascript Codes #
-
-# 2. PHP Codes #
-
-# 3. MYSQL Codes #
-
 ## Multiquery ##
 
 ### Joining 3 tables ###
